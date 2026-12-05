@@ -1,6 +1,6 @@
 {
  "title": "PIONEER PSI December Run 2026 - Shift Schedule",
- "updated": "2026-12-05 17:19",
+ "updated": "2026-12-05 17:20",
  "meeting": {
   "room": "SZ-WBGB/020",
   "zoom": "",
@@ -545,7 +545,7 @@
    },
    "oncall": {
     "DAQ": "Patrick",
-    "Beam": "Peter",
+    "Beam": null,
     "MuPix": "Marius",
     "ATAR": "Adam"
    }
@@ -586,7 +586,7 @@
    },
    "oncall": {
     "DAQ": "Patrick",
-    "Beam": "Peter",
+    "Beam": null,
     "MuPix": "Marius",
     "ATAR": "Adam"
    }
@@ -627,7 +627,7 @@
    },
    "oncall": {
     "DAQ": "Patrick",
-    "Beam": "Peter",
+    "Beam": null,
     "MuPix": "Marius",
     "ATAR": "Adam"
    }
@@ -666,7 +666,7 @@
    },
    "oncall": {
     "DAQ": "Patrick",
-    "Beam": "Peter",
+    "Beam": null,
     "MuPix": "Marius",
     "ATAR": "Adam"
    }
@@ -705,7 +705,7 @@
    },
    "oncall": {
     "DAQ": "Patrick",
-    "Beam": "Peter",
+    "Beam": null,
     "MuPix": "Marius",
     "ATAR": "Adam"
    }
