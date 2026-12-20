@@ -1,6 +1,6 @@
 {
  "title": "PIONEER PSI December Run 2026 - Shift Schedule",
- "updated": "2026-12-19 15:43",
+ "updated": "2026-12-20 09:04",
  "meeting": {
   "room": "SZ-WBGB/020",
   "zoom": "",
@@ -1002,7 +1002,7 @@
      "MS": "Kolja"
     },
     "A": {
-     "RC": "Quentin",
+     "RC": "Andreas",
      "ATAR": "Andreas",
      "SUP": "Jack",
      "MS": "Wren"
@@ -1011,7 +1011,7 @@
      "RC": "Jessie",
      "ATAR": "Jessie",
      "SUP": "Patrick",
-     "MS": "Timon"
+     "MS": null
     }
    },
    "meeting": {
@@ -1037,8 +1037,13 @@
   {
    "date": "2026-12-22",
    "slots": {
+    "C": {
+     "RC": "Josh",
+     "ATAR": null,
+     "MS": "Timon"
+    },
     "A": {
-     "RC": "Quentin",
+     "RC": "Andreas",
      "ATAR": "Andreas",
      "SUP": "Jack",
      "MS": "Wren"
@@ -1047,7 +1052,7 @@
      "RC": "Francesco",
      "ATAR": "Jessie",
      "SUP": "Patrick",
-     "MS": "Timon"
+     "MS": null
     }
    },
    "meeting": {
